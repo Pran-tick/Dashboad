@@ -13,12 +13,13 @@ import {
   DropdownMenuTrigger,
 } from "@/components/ui/dropdown-menu";
 import { Button } from "./ui/button";
+import { SidebarTrigger } from "./ui/sidebar";
 const Navbar = () => {
   const { theme, setTheme } = useTheme();
   return (
     <nav className="flex items-center p-4 justify-between">
       {/* left */}
-      Collapse Button
+      <SidebarTrigger />
       {/* right */}
       <div className="flex items-center gap-4">
         <Link href="/">Dashboard</Link>
